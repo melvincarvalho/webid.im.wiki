@@ -1,0 +1,1 @@
+http://whoo.ps/2015/02/23/futures-of-text

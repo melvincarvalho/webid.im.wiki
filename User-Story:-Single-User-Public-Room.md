@@ -1,5 +1,6 @@
-* channel to read from
-* WebID
-* channel to write to can be (1)
-* name can be 2
-* avatar -- can be default
+- channel to read from
+- channel to write to can be (1)
+
+- WebID
+- name can be webid
+- avatar -- can be default

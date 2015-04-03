@@ -6,3 +6,5 @@ intercom modern messaging : http://blog.intercom.io/live-chat-modern-messaging/
 http://www.theverge.com/2015/1/21/7867529/whatsapp-is-coming-to-the-web
 
 https://bloggeek.me/enterprise-messaging-gobble-unified-communications/
+
+http://ben-evans.com/benedictevans/2015/3/24/the-state-of-messaging

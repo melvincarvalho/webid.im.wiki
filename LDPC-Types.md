@@ -17,5 +17,52 @@ This workflow divides each LDPC into daily sub containers, one per friend (as de
 
 ### friendsdaily
 
+This is a combination of friends and daily.
+
+### Sample code
+
+			// getChannel
+			// 4 workflows
+			//
+			// single       : normal self contained ldpc
+			// daily        : one subdir per day
+			// friends      : one subdir per friends hash
+			// friendsdaily : subdir by friends, then by day
+			function getChannel(ldpc, type, date, hash) {
+				if (!ldpc) {
+					return;
+				}
+
+				if (!date) date = template.settings.date;
+				if (!type) type = template.settings.type;
+				if (!ldpc) ldpc = template.settings.ldpc;
+				if (!type) hash = template.settings.hash;
+
+				var today = new Date().toISOString().substr(0,10);
+				if (!date) date = today;
+
+				if (ldpc.slice(-1) !== '/') {
+					ldpc += '/';
+				}
+
+				if (type==='single') {
+					return ldpc;
+				}
+
+				if (type==='daily') {
+					return ldpc + date + '/';
+				}
+
+				if (type==='friends') {
+					return ldpc + hash + '/';
+				}
+
+				if (type==='friendsdaily') {
+					//return ldpc + hash + '/' + date + '/';
+					return ldpc;
+				}
+
+				return ldpc;
+			}
 
 

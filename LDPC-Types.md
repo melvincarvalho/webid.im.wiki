@@ -12,6 +12,9 @@ This workflow divides each LDPC into daily sub containers, one per day.  The for
 
 ### friends
 
+This workflow divides each LDPC into daily sub containers, one per friend (as delineated by foaf : knows).  The format of the friend is sha256(URI).  
+
+
 ### friendsdaily
 
 

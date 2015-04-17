@@ -8,6 +8,8 @@ This is a simple workflow that by default pulls data from the LDPC and sends dat
 
 ### daily
 
+This workflow divides each LDPC into daily sub containers, one per day.  The format of the date is dd-mm-yyyy.  In general data from today's container will be pulled in, and written to.  If no sub container exists, one will be created dynamically, as needed.  
+
 ### friends
 
 ### friendsdaily

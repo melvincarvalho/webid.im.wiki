@@ -2,13 +2,15 @@ Each Linked Data Platform container can be a one of a number of types.  The type
 
 There are currently 4 types.
 
-# simple
+### simple
 
-# daily
+This is a simple workflow that by default pulls data from the LDPC and sends data to that LDPC.
 
-# friends
+### daily
 
-# friendsdaily
+### friends
+
+### friendsdaily
 
 
 

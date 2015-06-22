@@ -8,6 +8,6 @@ https://www.waartaa.com/
 
 http://demo.shout-irc.com/
 
-SOON
-
 http://telegram.org/
+
+http://whatsapp-desktop.com/#download

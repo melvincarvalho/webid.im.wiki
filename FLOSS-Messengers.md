@@ -11,3 +11,5 @@ http://demo.shout-irc.com/
 http://telegram.org/
 
 http://whatsapp-desktop.com/#download
+
+https://sdelements.github.io/lets-chat/

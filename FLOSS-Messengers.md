@@ -15,5 +15,3 @@ http://whatsapp-desktop.com/#download
 https://sdelements.github.io/lets-chat/
 
 https://www.jsxc.org/
-
-https://github.com/sdelements/lets-chat

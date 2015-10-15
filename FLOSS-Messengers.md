@@ -1,3 +1,5 @@
+# Generic
+
 https://whispersystems.org/blog/the-new-signal/
 
 https://matrix.org/
@@ -16,4 +18,8 @@ https://sdelements.github.io/lets-chat/
 
 https://www.jsxc.org/
 
+# Slack like
+
 https://www.zulip.org/
+
+https://github.com/RocketChat/Rocket.Chat

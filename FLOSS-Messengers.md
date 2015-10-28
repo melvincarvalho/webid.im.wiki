@@ -23,3 +23,7 @@ https://www.jsxc.org/
 https://www.zulip.org/
 
 https://github.com/RocketChat/Rocket.Chat
+
+# chat buttons
+
+https://github.com/gitterHQ/sidecar

@@ -27,3 +27,7 @@ https://github.com/RocketChat/Rocket.Chat
 # chat buttons
 
 https://github.com/gitterHQ/sidecar
+
+# IRC based
+
+http://ircanywhere.com/

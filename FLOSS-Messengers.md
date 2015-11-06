@@ -14,8 +14,6 @@ http://telegram.org/
 
 http://whatsapp-desktop.com/#download
 
-https://sdelements.github.io/lets-chat/
-
 https://www.jsxc.org/
 
 # Slack like
@@ -25,6 +23,8 @@ https://www.zulip.org/
 https://github.com/RocketChat/Rocket.Chat
 
 http://www.mattermost.org/
+
+https://sdelements.github.io/lets-chat/
 
 # chat buttons
 

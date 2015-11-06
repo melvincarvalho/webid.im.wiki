@@ -24,6 +24,8 @@ https://www.zulip.org/
 
 https://github.com/RocketChat/Rocket.Chat
 
+http://www.mattermost.org/
+
 # chat buttons
 
 https://github.com/gitterHQ/sidecar

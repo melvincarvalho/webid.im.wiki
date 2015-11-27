@@ -16,6 +16,10 @@ http://whatsapp-desktop.com/#download
 
 https://www.jsxc.org/
 
+# node / electron
+
+https://github.com/moose-team/friends
+
 # Slack like
 
 https://www.zulip.org/

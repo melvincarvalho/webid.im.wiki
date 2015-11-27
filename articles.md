@@ -10,3 +10,5 @@ https://bloggeek.me/enterprise-messaging-gobble-unified-communications/
 http://ben-evans.com/benedictevans/2015/3/24/the-state-of-messaging
 
 https://medium.com/the-activate-outlook/the-messaging-phenomenon-has-hardly-begun-cdaeaf735cb2#.91c2rqps5
+
+http://techcrunch.com/2015/11/26/the-many-ways-of-wechat-how-messaging-is-eating-the-world/

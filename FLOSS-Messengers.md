@@ -30,6 +30,10 @@ http://www.mattermost.org/
 
 https://sdelements.github.io/lets-chat/
 
+# facebook
+
+https://github.com/sindresorhus/caprine
+
 # chat buttons
 
 https://github.com/gitterHQ/sidecar

@@ -16,6 +16,8 @@ http://whatsapp-desktop.com/#download
 
 https://www.jsxc.org/
 
+https://vector.im/
+
 # node / electron
 
 https://github.com/moose-team/friends

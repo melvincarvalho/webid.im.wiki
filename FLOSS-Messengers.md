@@ -30,6 +30,8 @@ https://github.com/moose-team/friends
 
 https://github.com/irungentoo/toxcore
 
+https://github.com/BelledonneCommunications
+
 # Slack like
 
 https://www.zulip.org/

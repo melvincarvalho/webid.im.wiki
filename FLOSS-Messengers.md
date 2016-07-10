@@ -20,6 +20,8 @@ https://vector.im/
 
 https://chatsecure.org/
 
+https://github.com/surespot
+
 # node / electron
 
 https://github.com/moose-team/friends

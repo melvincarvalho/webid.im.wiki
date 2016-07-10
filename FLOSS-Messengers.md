@@ -60,3 +60,6 @@ https://github.com/quassel/quassel
 
 https://smuxi.im/contribute/
 
+# Linked Data
+
+https://github.com/linkeddata/solid-app-set/blob/master/chat/chatPane.js

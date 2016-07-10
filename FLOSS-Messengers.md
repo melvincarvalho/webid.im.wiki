@@ -22,6 +22,10 @@ https://vector.im/
 
 https://github.com/moose-team/friends
 
+# skype like
+
+https://github.com/irungentoo/toxcore
+
 # Slack like
 
 https://www.zulip.org/

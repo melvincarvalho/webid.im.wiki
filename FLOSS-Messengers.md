@@ -55,3 +55,8 @@ https://github.com/gitterHQ/sidecar
 http://ircanywhere.com/
 
 https://github.com/thelounge/lounge
+
+https://github.com/quassel/quassel
+
+https://smuxi.im/contribute/
+

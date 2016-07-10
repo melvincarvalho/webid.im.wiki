@@ -18,6 +18,8 @@ https://www.jsxc.org/
 
 https://vector.im/
 
+https://chatsecure.org/
+
 # node / electron
 
 https://github.com/moose-team/friends

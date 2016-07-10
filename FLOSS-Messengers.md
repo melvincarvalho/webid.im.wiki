@@ -43,3 +43,5 @@ https://github.com/gitterHQ/sidecar
 # IRC based
 
 http://ircanywhere.com/
+
+https://github.com/thelounge/lounge

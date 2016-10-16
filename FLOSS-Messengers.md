@@ -26,6 +26,8 @@ https://github.com/surespot
 
 https://github.com/moose-team/friends
 
+https://github.com/haadcode/orbit
+
 # skype like
 
 https://github.com/irungentoo/toxcore

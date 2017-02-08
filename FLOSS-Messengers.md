@@ -62,6 +62,11 @@ https://github.com/quassel/quassel
 
 https://smuxi.im/contribute/
 
+# Encryption
+
+https://github.com/keybase/client
+
 # Linked Data
 
 https://github.com/linkeddata/solid-app-set/blob/master/chat/chatPane.js
+

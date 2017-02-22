@@ -66,6 +66,10 @@ https://smuxi.im/contribute/
 
 https://github.com/keybase/client
 
+# Widgets
+
+https://github.com/idoco/intergram
+
 # Linked Data
 
 https://github.com/linkeddata/solid-app-set/blob/master/chat/chatPane.js

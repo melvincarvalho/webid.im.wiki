@@ -28,6 +28,8 @@ https://github.com/moose-team/friends
 
 https://github.com/haadcode/orbit
 
+https://wire.com/en/
+
 # skype like
 
 https://github.com/irungentoo/toxcore

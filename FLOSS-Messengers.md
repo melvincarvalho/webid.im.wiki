@@ -46,6 +46,10 @@ http://www.mattermost.org/
 
 https://sdelements.github.io/lets-chat/
 
+https://github.com/pusher/react-slack-clone
+
+https://gitlab.com/gitlab-org/gitter/webapp/
+
 # facebook
 
 https://github.com/sindresorhus/caprine

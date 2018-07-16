@@ -50,6 +50,8 @@ https://github.com/pusher/react-slack-clone
 
 https://gitlab.com/gitlab-org/gitter/webapp/
 
+https://github.com/yue/wey
+
 # facebook
 
 https://github.com/sindresorhus/caprine

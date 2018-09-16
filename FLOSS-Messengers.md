@@ -32,6 +32,8 @@ https://wire.com/en/
 
 # skype like
 
+https://jitsi.org/
+
 https://github.com/irungentoo/toxcore
 
 https://github.com/BelledonneCommunications

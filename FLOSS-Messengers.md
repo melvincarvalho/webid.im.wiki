@@ -62,6 +62,10 @@ https://github.com/yue/wey
 
 https://github.com/sindresorhus/caprine
 
+# telegram
+
+https://github.com/zhukov/webogram#webogram--telegram-web-app
+
 # chat buttons
 
 https://github.com/gitterHQ/sidecar

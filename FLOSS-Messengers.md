@@ -26,6 +26,9 @@ https://chatsecure.org/
 
 https://github.com/surespot
 
+https://github.com/vector-im/riot-web
+
+
 # node / electron
 
 https://github.com/moose-team/friends
